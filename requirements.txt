@@ -1,0 +1,25 @@
+# MCP Framework
+mcp[cli]>=1.2.1
+fastmcp>=0.1.0
+
+# AutoCAD/Autodesk COM automation (Windows)
+pywin32>=306
+
+# DXF headless processing (fallback sans AutoCAD)
+ezdxf>=1.1.0
+
+# Coordonnées & SIG / Coordonnates & GIS
+pyproj>=3.6.0
+shapely>=2.0.0
+
+# Données / Data
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# HTTP (Autodesk Platform Services / APS)
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Utilitaires / Utilities
+structlog>=24.0.0
+rich>=13.0.0

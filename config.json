@@ -1,0 +1,72 @@
+{
+  "app": {
+    "name": "autodesk-mcp",
+    "version": "1.0.0",
+    "description": "Serveur MCP Autodesk pour AutoCAD, Civil 3D et Map 3D"
+  },
+  "autocad": {
+    "preferred_app": "auto",
+    "apps": {
+      "autocad": "AutoCAD.Application",
+      "civil3d": "AeccXUiLand.AeccApplication.13.5",
+      "map3d": "AutoCAD.Application"
+    },
+    "startup_wait_time": 20,
+    "command_delay": 0.3,
+    "ipc_timeout": 30,
+    "ipc_temp_dir": "C:/temp/autocad_mcp"
+  },
+  "drawing": {
+    "default_filename": "nouveau_dessin.dwg",
+    "output_dir": "C:/temp/autocad_mcp/output",
+    "auto_save": false
+  },
+  "layers": {
+    "standards": {
+      "TOPO": {"color": 2, "linetype": "Continuous", "description": "Topographie"},
+      "VOIRIE": {"color": 1, "linetype": "Continuous", "description": "Voirie"},
+      "BATIMENT": {"color": 3, "linetype": "Continuous", "description": "Bâtiments"},
+      "HYDROLOGIE": {"color": 5, "linetype": "Continuous", "description": "Hydrologie"},
+      "VEGETATION": {"color": 82, "linetype": "Continuous", "description": "Végétation"},
+      "COTATION": {"color": 7, "linetype": "Continuous", "description": "Cotations"},
+      "TEXTE": {"color": 7, "linetype": "Continuous", "description": "Textes"},
+      "GRILLE": {"color": 8, "linetype": "DASHED", "description": "Grille de référence"},
+      "LIMITE": {"color": 1, "linetype": "CENTER", "description": "Limites parcellaires"},
+      "RESEAU_EAU": {"color": 5, "linetype": "Continuous", "description": "Réseau eau potable"},
+      "RESEAU_EGOUT": {"color": 30, "linetype": "Continuous", "description": "Réseau assainissement"},
+      "RESEAU_ELEC": {"color": 6, "linetype": "Continuous", "description": "Réseau électrique"},
+      "CIVIL_SURFACE": {"color": 4, "linetype": "Continuous", "description": "Surfaces Civil 3D"},
+      "CIVIL_ALIGN": {"color": 1, "linetype": "Continuous", "description": "Alignements Civil 3D"},
+      "CIVIL_PROFIL": {"color": 3, "linetype": "Continuous", "description": "Profils Civil 3D"},
+      "CIVIL_CORRIDOR": {"color": 30, "linetype": "Continuous", "description": "Corridors Civil 3D"},
+      "SIG_POINT": {"color": 2, "linetype": "Continuous", "description": "Points SIG"},
+      "SIG_LIGNE": {"color": 3, "linetype": "Continuous", "description": "Lignes SIG"},
+      "SIG_POLYGONE": {"color": 4, "linetype": "Continuous", "description": "Polygones SIG"}
+    }
+  },
+  "gis": {
+    "default_crs": "EPSG:4326",
+    "working_crs": "EPSG:2154",
+    "common_crs": {
+      "WGS84": "EPSG:4326",
+      "RGF93_Lambert93": "EPSG:2154",
+      "RGF93_CC42": "EPSG:3942",
+      "RGF93_CC43": "EPSG:3943",
+      "RGF93_CC44": "EPSG:3944",
+      "RGF93_CC45": "EPSG:3945",
+      "RGF93_CC46": "EPSG:3946",
+      "RGF93_CC47": "EPSG:3947",
+      "RGF93_CC48": "EPSG:3948",
+      "RGF93_CC49": "EPSG:3949",
+      "RGF93_CC50": "EPSG:3950",
+      "NTF_Lambert2E": "EPSG:27572",
+      "UTM32N": "EPSG:32632",
+      "UTM31N": "EPSG:32631",
+      "WebMercator": "EPSG:3857"
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "C:/temp/autocad_mcp/server.log"
+  }
+}
